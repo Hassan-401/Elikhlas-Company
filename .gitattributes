@@ -1,0 +1,12 @@
+# Normalize text files to LF in the repository, keep native endings on checkout.
+* text=auto
+
+*.html text
+*.css  text
+*.js   text
+*.md   text
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
